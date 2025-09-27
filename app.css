@@ -1,0 +1,291 @@
+/* Import Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style: none;
+}
+body ,html{
+    overflow-x: hidden;
+}
+
+/* Navbar Styling */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(0, 0, 0, 0.8);
+    color: whitesmoke;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links li {
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+/* Active Link */
+.active {
+    color: #fc036b;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Header Styling */
+header {
+    width: 100vw;
+    height: 100vh;
+    background-image: url("./img/header-bg.png");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.header-content {
+    color: whitesmoke;
+}
+
+.header-content h2 {
+    font-size: 4vmin;
+}
+
+.line {
+    width: 150px;
+    height: 4px;
+    background: #fc036b;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+
+.header-content h1 {
+    font-size: 7vmin;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.ctn {
+    padding: 10px 20px;
+    background: #fc036b;
+    border-radius: 30px;
+    color: whitesmoke;
+    font-size: 18px;
+    font-weight: 500;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.ctn:hover {
+    background: #d0025b;
+}
+
+/* Menu Button */
+.menu-btn {
+    width: 40px;
+    cursor: pointer;
+    display: none;
+}
+
+/* Evensts */
+section{
+    width: 80%;
+    margin: 80px auto;
+}
+
+.title{
+    text-align: center;
+    font-size: 4vmin;
+    color: #49497e;
+}
+.row{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    
+}
+.row .col{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    padding: 20px;
+}
+.events .row{
+margin-top: 50px;
+    
+}
+h4{
+    font-size: 3vmin;
+    color: #484872;
+    margin: 20px auto;
+}
+p{
+    color: #7c7c7c;
+    padding: 0px 40px;
+
+}
+.events .ctn{
+    margin-top: 30px;
+}
+.explore {
+    width: 100%;
+    height: 100vh;
+    background-image: url("./img/bg2.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+
+
+}
+.explore-content{
+    width: 50%;
+    padding: 20px;
+    color: whitesmoke;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+.explore-content h1{
+    font-size: 4vmin;
+    white-space: nowrap;
+    
+}
+.explore-content .line{
+    margin-bottom: 50px;
+}
+.explore-content p {
+    color: rgb(221,221,221);
+}
+.explore-content .ctn {
+    margin-top: 40px;
+}
+
+.content-col{
+    width: 40%;
+}
+.image-col{
+    width: 60%;
+}
+
+.tours .row .col{
+    width: 50%;
+}
+
+.tours .image-gallary{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    align-items: center;
+}
+.image-gallary img {
+   max-width: 250px;
+    /* margin: 5px; */
+
+}
+.content-col h1{
+    font-size: 7vmin;
+    color: #484872;
+}
+
+.content-col .line{
+    margin-left: -1px;
+}
+.content-col p{
+    padding: 0;
+    margin: 30px auto;
+}
+
+.content-col .ctn {
+    margin-left: -1000px;
+}
+
+.footer{
+    width: 100%;
+   min-height: 150px;
+    padding: 20px 80px;
+    margin: 0;
+    background: #484872;
+    text-align: center;
+
+}
+
+.footer p {
+    color: whitesmoke;
+    margin: 20px auto;
+    padding: 20px auto;
+}
+
+
+
+
+
+
+/* 🔥 Mobile Responsive Design */
+@media only screen and (max-width: 850px) {
+    /* Show Menu Button */
+    .menu-btn {
+        display: block;
+    }
+
+    /* Hide Navigation Initially */
+    .nav-links {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: #484872;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transform: translateY(-100%);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    /* When menu is active */
+    .nav-links.mobile-menu {
+        transform: translateY(0%);
+    }
+
+    .nav-links li {
+        margin: 20px 0;
+        font-size: 22px;
+    }
+    .row{
+        flex-direction: column;
+    }
+    .row .col{
+        margin: 20px auto;
+    }
+    .col img{
+        max-width: 90%;
+    }
+}
